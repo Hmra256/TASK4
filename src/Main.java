@@ -8,6 +8,7 @@ public class Main {
         Book book2 = new Book("The Two Towers", 352);
         Book book3 = new Book("The Return of the King", 416);
         Book book4 = new Book("The lost city", 310);
+        Book book5 = new Book("The betrayal in the city", 310);
 
         Book[] books = {book1, book2, book3,book4};
 
