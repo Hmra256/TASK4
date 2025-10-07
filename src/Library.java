@@ -15,6 +15,7 @@ public class Library {
         System.out.println("BOOKS AVAILABLE:");
         for (Book book : books){
             System.out.println(book.displayInfo());
+            System.out.println("THE WORLD WIDE LIBRARY");
         }
     }
 }
