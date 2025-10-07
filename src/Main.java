@@ -9,7 +9,7 @@ public class Main {
         Book book3 = new Book("The Return of the King", 416);
         Book book4 = new Book("The lost city", 310);
 
-        Book[] books = {book1, book2, book3};
+        Book[] books = {book1, book2, book3,book4};
 
         Library library = new Library("NYC Public Library", 1897, books);
 
